@@ -25,8 +25,8 @@ export interface JournalPost {
 }
 export type PostSummary = Omit<JournalPost, "sections" | "sources">;
 const editorialImage = (slug: string, alt: string) => ({
-  src: `/images/blog/${slug}.webp`,
-  thumbnail: `/images/blog/${slug}-thumb.webp`,
+  src: `/images/blog/${slug}-color.webp`,
+  thumbnail: `/images/blog/${slug}-color-thumb.webp`,
   alt,
   width: 1440,
   height: 960,
@@ -36,7 +36,7 @@ const journalEntries: Omit<JournalPost, "minutes">[] = [
     slug: "como-una-web-ayuda-a-vender",
     experience: "website",
     updated: "2026-11-17",
-    image: editorialImage("como-una-web-ayuda-a-vender", "Ilustración de una página web de papel conectada a una conversación mediante una línea de latón."),
+    image: editorialImage("como-una-web-ayuda-a-vender", "Ilustración 3D azul y naranja de una página web conectada con una consulta de cliente."),
     title: "Tu cliente tiene dudas. Tu web puede ayudarle a decidir.",
     description: "Compara una oferta vaga con una clara y prueba cómo podría cambiar una consulta. Ideas para que tu web ayude al cliente a entender tus servicios.",
     category: "Negocios y ventas", date: "2026-10-28", art: "web",
@@ -65,7 +65,7 @@ const journalEntries: Omit<JournalPost, "minutes">[] = [
     slug: "excel-o-sistema-para-mi-negocio",
     experience: "systems",
     updated: "2026-11-17",
-    image: editorialImage("excel-o-sistema-para-mi-negocio", "Ilustración de hojas de cálculo de papel que convergen en un único sistema organizado."),
+    image: editorialImage("excel-o-sistema-para-mi-negocio", "Hojas de cálculo verdes conectadas con módulos de inventario y equipo en una ilustración 3D multicolor."),
     title: "¿Excel o un sistema? Mira dónde se atasca tu negocio.",
     description: "¿Ordenar Excel, conectar herramientas o evaluar un sistema? Marca las situaciones de tu equipo y explora por dónde empezar con una guía interactiva.",
     category: "Operaciones", date: "2026-10-28", art: "automation",
@@ -93,7 +93,7 @@ const journalEntries: Omit<JournalPost, "minutes">[] = [
   {
     slug: "cuanto-cuesta-pagina-web-peru",
     experience: "pricing",
-    image: editorialImage("cuanto-cuesta-pagina-web-peru", "Ilustración de tres páginas web de papel con distintos alcances y una etiqueta de precio sin cifras."),
+    image: editorialImage("cuanto-cuesta-pagina-web-peru", "Tres diseños web en azul, lila y coral junto a una etiqueta amarilla que representa sus distintos alcances."),
     title: `¿Cuánto cuesta una página web en Perú? Desde US$ ${basicPlan.price}`,
     description: `Compara páginas web desde US$ ${basicPlan.price}, 120 y 300 en JAIAX Labs. Qué incluye cada plan y qué se paga aparte: dominio, hosting y mantenimiento.`,
     category: "Desarrollo web",
@@ -179,7 +179,7 @@ const journalEntries: Omit<JournalPost, "minutes">[] = [
   {
     slug: "automatizacion-n8n-negocios",
     experience: "automation",
-    image: editorialImage("automatizacion-n8n-negocios", "Ilustración de cinco nodos de papel unidos por caminos de latón que representan un flujo de automatización."),
+    image: editorialImage("automatizacion-n8n-negocios", "Marca n8n al centro de un flujo 3D con correo, decisiones, datos y confirmaciones en tonos fucsia y lila."),
     title:
       "¿Qué es n8n y para qué sirve? Guía con ejemplos",
     description:
@@ -299,7 +299,7 @@ const journalEntries: Omit<JournalPost, "minutes">[] = [
     slug: "seo-para-web-de-servicios",
     experience: "seo",
     updated: "2026-11-17",
-    image: editorialImage("seo-para-web-de-servicios", "Ilustración de una lupa de latón que destaca un resultado dentro de una página web de papel."),
+    image: editorialImage("seo-para-web-de-servicios", "Una lupa azul amplía un resultado destacado en coral dentro de una búsqueda ilustrada en 3D."),
     title:
       "SEO para una web de servicios: ayuda a que te encuentren y te entiendan.",
     description:

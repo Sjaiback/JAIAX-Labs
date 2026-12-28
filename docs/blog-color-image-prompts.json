@@ -1,0 +1,47 @@
+{
+  "tool": "built-in image_gen",
+  "style": "Vibrant three-dimensional editorial illustrations with strong colors and mobile-readable focal subjects.",
+  "officialReference": "https://guidelines.n8n.design/downloads/logo/lockup/n8n-logo-black-accent.svg",
+  "images": [
+    {
+      "key": "n8n",
+      "slug": "automatizacion-n8n-negocios",
+      "prompt": "Use case: stylized-concept. Create a vibrant premium editorial cover for a Spanish technology blog about n8n automation. Wide landscape 3:2. Playful polished 3D render of large coral-pink workflow modules connected by bright curved tubes across a vivid lilac and electric peach studio background. A big central pristine white rounded rectangular card, facing camera, holds ONLY the exact official n8n logo from reference image 1. Reference image 1 is a brand identity reference, not a composition to edit: preserve the black wordmark and pink symbol geometry and proportions accurately, no other words. Flow modules with a mail icon, branching path, spreadsheet grid, completion checkmark surround it, visually organized and readable as a thumbnail. Rich saturated colors, tactile glossy surfaces, crisp shadows, beautiful product lighting, energetic and sophisticated. Avoid beige, paper-cut, charcoal backdrop, generic neon cyberpunk, tiny text, watermarks, fake charts. Keep focal subjects central with generous outer safe margins for a 2:1 crop.",
+      "generatedFile": "exec-a18b9e53-59e5-44bd-b027-fc0b180472da.png",
+      "asset": "public/images/blog/automatizacion-n8n-negocios-color.webp",
+      "thumbnail": "public/images/blog/automatizacion-n8n-negocios-color-thumb.webp"
+    },
+    {
+      "key": "sales",
+      "slug": "como-una-web-ayuda-a-vender",
+      "prompt": "Use case: stylized-concept. Generate a vivid premium 3D editorial blog cover, landscape 3:2, for an article about turning website visits into customer inquiries. A large beautiful floating cobalt-blue browser window with a vivid orange CTA tile and white clean layout shapes, a curving tangerine path turning into a large coral chat bubble with two friendly white rounded dots. An expressive white cursor physically points to the button. Deep vivid ultramarine studio background with pools of cyan light, electric orange and pink accents, playful dimensional objects and real soft shadows. Dynamic diagonal composition, sophisticated art direction, big clear shapes readable on mobile thumbnails, main subjects central safe for 2:1 crop. No text, logos, numbers, beige paper, boring dark gray background, people, watermarks or tiny UI.",
+      "generatedFile": "exec-b0ad1154-c88e-4f48-8df0-a48efbdd0a36.png",
+      "asset": "public/images/blog/como-una-web-ayuda-a-vender-color.webp",
+      "thumbnail": "public/images/blog/como-una-web-ayuda-a-vender-color-thumb.webp"
+    },
+    {
+      "key": "systems",
+      "slug": "excel-o-sistema-para-mi-negocio",
+      "prompt": "Use case: stylized-concept. One vivid premium editorial 3D illustration, landscape 3:2, about moving from disconnected spreadsheets to a coordinated business system. Emerald green and mint studio world. On one side a floating emerald spreadsheet panel with clearly visible simple white rows and cells; connected through thick curved lime tubes to a turquoise organized dashboard with three clean colored modules, a magenta inventory cube, a white checkmark and orange status dot. Clear transformation from messy separated sheets to organized connected blocks. Sculptural glossy and matte plastic, beautiful precise soft shadows, bright fresh palette emerald, mint, acid lime with coral accents. Big strong central composition, clean readable silhouettes, crop-safe central area for 2:1. No invented logos, no words, no numbers, no money, no paper-cut beige, no black background, no watermark.",
+      "generatedFile": "exec-825b4be9-986a-4a43-8925-b517943daa02.png",
+      "asset": "public/images/blog/excel-o-sistema-para-mi-negocio-color.webp",
+      "thumbnail": "public/images/blog/excel-o-sistema-para-mi-negocio-color-thumb.webp"
+    },
+    {
+      "key": "pricing",
+      "slug": "cuanto-cuesta-pagina-web-peru",
+      "prompt": "Use case: stylized-concept. Premium colorful 3D editorial cover for a Spanish blog article comparing website pricing and scope. Wide landscape 3:2. Three beautifully designed browser panels of increasing scope stand as a sculptural arrangement, cobalt, white and hot coral, with large clean interface blocks. A large sculptural yellow price-tag shape with a circular hole sits prominently in front, no writing on it. Warm luminous apricot studio backdrop, lilac floor, saturated purple and sunny yellow accents, cheerful high-end design-studio art direction. Crisp dimensional forms, tactile materials, directional soft shadows, sophisticated lively composition, substantial subject, central composition safe for 2:1 banner crop. No words, no numbers, no currency symbols, no fake prices, no beige paper, no charcoal, no watermarks.",
+      "generatedFile": "exec-b454d369-a3bc-4ee0-8a09-ae23b6e14b32.png",
+      "asset": "public/images/blog/cuanto-cuesta-pagina-web-peru-color.webp",
+      "thumbnail": "public/images/blog/cuanto-cuesta-pagina-web-peru-color-thumb.webp"
+    },
+    {
+      "key": "seo",
+      "slug": "seo-para-web-de-servicios",
+      "prompt": "Use case: stylized-concept. Create a vibrant premium editorial 3D cover for a blog explaining SEO and being discovered in Google search. Wide landscape 3:2. A large translucent cobalt magnifying glass at an angle over a floating clean white search-result card. One result is highlighted in saturated coral and yellow while two other results are simple lavender blocks. A colorful four-color abstract search motif made of separate red yellow green blue tiles sits to one side, not a logo imitation. Bright saturated azure studio background, mint and sunny yellow accents, beautifully lit frosted glass and smooth plastic, playful but precise shapes and vivid shadows, big readable composition. Central focal subjects safe for 2:1 crop. No text, no pseudo-letters, no rankings or claims, no beige, no dull charcoal backdrop, no watermark.",
+      "generatedFile": "exec-eece20ee-b5d0-4a1b-a123-eb6e88fb0823.png",
+      "asset": "public/images/blog/seo-para-web-de-servicios-color.webp",
+      "thumbnail": "public/images/blog/seo-para-web-de-servicios-color-thumb.webp"
+    }
+  ]
+}
