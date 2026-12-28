@@ -3,6 +3,7 @@ import Image from "@/components/ui/site-image";
 import { useState } from "react";
 import { publicProjects } from "@/data/site";
 import { Reveal } from "@/components/ui";
+import Link from "@/components/ui/site-link";
 export function ProjectGrid({ filterable = false }: { filterable?: boolean }) {
   const [filter, setFilter] = useState("Todos");
   const categories = ["Todos", ...publicProjects.map((p) => p.category)];
@@ -51,6 +52,9 @@ export function ProjectGrid({ filterable = false }: { filterable?: boolean }) {
                     <h3 id={`project-${p.id}`}>{p.name}</h3>
                   </div>
                   <p>{p.description}</p>
+                  <Link className="text-link" href={`/proyectos/${p.slug}/`}>
+                    Conocer el concepto {p.name} ↗
+                  </Link>
                   <div className="tech-tags" aria-label="Áreas del concepto">
                     {p.technologies.map((t) => (
                       <span key={t}>{t}</span>

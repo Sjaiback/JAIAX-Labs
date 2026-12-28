@@ -62,7 +62,7 @@ export default async function Article({
             datePublished: `${p.date}T12:00:00-05:00`,
             dateModified: `${p.updated || p.date}T12:00:00-05:00`,
             inLanguage: "es-PE",
-            mainEntityOfPage: `${site.url}/blog/${p.slug}`,
+            mainEntityOfPage: `${site.url}/blog/${p.slug}/`,
             author: {
               "@type": "Organization",
               name: site.name,
@@ -103,12 +103,15 @@ export default async function Article({
         </div>
         <div className="article-layout">
           <ArticleTools
-            sections={[{ id: "ejemplo-interactivo", title: articleExperiences[p.experience].title }, ...p.sections.map((s) => ({ id: s.id, title: s.title }))]}
+            sections={p.sections.flatMap((s, index) => [
+              { id: s.id, title: s.title },
+              ...(index === 0 ? [{ id: "ejemplo-interactivo", title: articleExperiences[p.experience].title }] : []),
+            ])}
           />
           <article className="article-body" data-reading-body>
-            <ArticlePlayground kind={p.experience} />
             {p.sections.map((s, i) => (
-              <section id={s.id} key={s.id}>
+              <div key={s.id}>
+              <section id={s.id}>
                 <span className="article-section-number">0{i + 1} /</span>
                 <h2>{s.title}</h2>
                 {s.paragraphs.map((text) => (
@@ -125,6 +128,8 @@ export default async function Article({
                   <li key={link.href}><Link className="text-link" href={link.href}>{link.label}<ArrowUpRight size={14} /></Link></li>
                 ))}</ul>}
               </section>
+              {i === 0 && <ArticlePlayground kind={p.experience} />}
+              </div>
             ))}
             {p.sources.length > 0 && (
               <section className="article-sources">

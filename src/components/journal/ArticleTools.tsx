@@ -32,7 +32,7 @@ export function ArticleTools({
                 href={`#${s.id}`}
                 aria-current={active === s.id ? "location" : undefined}
               >
-                <span>0{i + 1}</span>
+                <span>{String(i + 1).padStart(2, "0")}</span>
                 {s.title}
               </a>
             </li>

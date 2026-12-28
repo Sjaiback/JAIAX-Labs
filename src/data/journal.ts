@@ -94,11 +94,11 @@ const journalEntries: Omit<JournalPost, "minutes">[] = [
     slug: "cuanto-cuesta-pagina-web-peru",
     experience: "pricing",
     image: editorialImage("cuanto-cuesta-pagina-web-peru", "Ilustración de tres páginas web de papel con distintos alcances y una etiqueta de precio sin cifras."),
-    title: "¿Cuánto cuesta una página web en Perú? Precios y planes",
-    description: `Prueba el selector de planes de JAIAX desde US$ ${basicPlan.price}: landing o web corporativa. Compara alcances y costos de dominio, hosting y mantenimiento.`,
+    title: `¿Cuánto cuesta una página web en Perú? Desde US$ ${basicPlan.price}`,
+    description: `Compara páginas web desde US$ ${basicPlan.price}, 120 y 300 en JAIAX Labs. Qué incluye cada plan y qué se paga aparte: dominio, hosting y mantenimiento.`,
     category: "Desarrollo web",
     date: "2026-10-26",
-    updated: "2026-11-17",
+    updated: "2026-12-28",
     art: "web",
     takeaway:
       `En JAIAX Labs, una landing empieza en US$ ${basicPlan.price}, de pago único de desarrollo. El costo depende de las páginas, las funciones y los materiales del proyecto. Dominio, hosting y mantenimiento se cotizan por separado.`,
@@ -181,12 +181,12 @@ const journalEntries: Omit<JournalPost, "minutes">[] = [
     experience: "automation",
     image: editorialImage("automatizacion-n8n-negocios", "Ilustración de cinco nodos de papel unidos por caminos de latón que representan un flujo de automatización."),
     title:
-      "¿Qué es n8n y para qué sirve? Ejemplos para negocios",
+      "¿Qué es n8n y para qué sirve? Guía con ejemplos",
     description:
-      "Qué es n8n y para qué sirve. Recorre un flujo interactivo y compara solicitudes completas, datos faltantes, duplicados y avisos fallidos.",
+      "Aprende qué es n8n, cómo funcionan sus nodos y qué tareas puedes automatizar. Ejemplos, costos de Cloud y self-hosting y un flujo para probar.",
     category: "Automatización",
     date: "2026-10-26",
-    updated: "2026-11-17",
+    updated: "2026-12-28",
     art: "automation",
     takeaway:
       "n8n permite conectar herramientas y automatizar tareas mediante flujos de trabajo formados por nodos. Sirve para mover y transformar información entre servicios siguiendo reglas definidas, con supervisión de una persona cuando hace falta.",
@@ -196,6 +196,10 @@ const journalEntries: Omit<JournalPost, "minutes">[] = [
         title: "Cómo se organiza un workflow en n8n",
         url: "https://docs.n8n.io/workflows/",
       },
+      {
+        title: "n8n Cloud, alojamiento propio y ediciones",
+        url: "https://docs.n8n.io/choose-n8n/",
+      },
     ],
     sections: [
       {
@@ -204,6 +208,12 @@ const journalEntries: Omit<JournalPost, "minutes">[] = [
         paragraphs: [
           "En n8n, un flujo de trabajo conecta nodos que ejecutan pasos de un proceso. Un evento inicia el flujo; después, los nodos consultan, transforman o envían datos según las conexiones y reglas que hayas definido. Por ejemplo, recibir una solicitud, comprobar sus campos y avisar al equipo responsable.",
           "La herramienta ayuda a conectar servicios, pero no decide por sí sola cómo debe funcionar tu negocio. Antes de usarla hay que confirmar qué integraciones están disponibles, qué permisos necesitan y quién revisará los errores o los casos excepcionales.",
+        ],
+        points: [
+          "Disparador (trigger): el evento que inicia el flujo, como un formulario recibido o una hora programada.",
+          "Nodo: cada paso que consulta, modifica o envía información.",
+          "Condición: una regla que decide por qué camino siguen los datos.",
+          "Ejecución: un recorrido concreto del flujo, cuyo resultado debes poder revisar.",
         ],
       },
       {
@@ -218,6 +228,24 @@ const journalEntries: Omit<JournalPost, "minutes">[] = [
           "Seguimiento operativo: detectar un cambio de estado y enviar un aviso interno, evitando notificaciones duplicadas.",
         ],
         links: [{ label: "Evaluar una automatización con n8n para mi negocio", href: "/servicios/automatizacion-n8n/" }],
+      },
+      {
+        id: "costos-n8n",
+        title: "¿n8n es gratis? Cloud y alojamiento propio",
+        paragraphs: [
+          "n8n ofrece una edición Community para alojamiento propio y planes de pago. n8n Cloud es la opción gestionada por el proveedor. Antes de elegir, compara las funciones y los límites de cada edición en su documentación oficial.",
+          "Que una edición no cobre licencia no significa que toda la automatización sea gratuita. En alojamiento propio debes presupuestar servidor, actualizaciones, copias de seguridad y operación. También pueden existir cargos de las herramientas conectadas. El diseño e implementación del flujo se cotizan por separado de esos gastos.",
+        ],
+        links: [{ label: "Comparar las opciones oficiales de n8n", href: "https://docs.n8n.io/choose-n8n/" }],
+      },
+      {
+        id: "programacion",
+        title: "¿Necesito programar para usar n8n?",
+        paragraphs: [
+          "El editor visual permite construir flujos conectando nodos. Para empezar, necesitas entender qué información entra y qué debe ocurrir en cada paso. Los casos más exigentes pueden requerir expresiones, código o conocimientos de API y autenticación.",
+          "Empieza con una tarea acotada: recibir una solicitud, validar campos y registrar el resultado. Si todavía no está claro cómo se comparte la información del equipo, primero conviene ordenar ese proceso.",
+        ],
+        links: [{ label: "Excel o un sistema: cómo decidir qué necesita tu negocio", href: "/blog/excel-o-sistema-para-mi-negocio/" }],
       },
       {
         id: "detectar",

@@ -1030,6 +1030,19 @@ section[id] {
   padding-top: 50px;
   padding-bottom: 24px;
 }
+.footer-resources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  padding-block: 18px;
+  border-bottom: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+.footer-resources a { padding-block: 8px; }
+.footer-resources a:hover { color: var(--gold-light); }
+.footer-resources a:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
 .footer-top {
   display: flex;
   justify-content: space-between;
