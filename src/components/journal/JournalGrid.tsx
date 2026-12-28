@@ -1,34 +1,32 @@
 "use client";
 import Link from "@/components/ui/site-link";
-import { ArrowUpRight, Search, X } from "lucide-react";
+import { ArrowUpRight, Search, X, Clock3 } from "lucide-react";
 import { useState } from "react";
 import Image from "@/components/ui/site-image";
 import type { PostSummary } from "@/data/journal";
 export function JournalCard({
   post,
-  index = 0,
 }: {
   post: PostSummary;
   index?: number;
 }) {
   return (
-    <Link href={`/blog/${post.slug}`} className="journal-card">
+    <Link href={`/blog/${post.slug}`} className="journal-card" data-topic={post.experience}>
       <div className="journal-cover">
         <Image className="journal-illustration" src={post.image.thumbnail} width={640} height={427} alt="" loading="lazy" />
-        <span className="journal-index">0{index + 1}</span>
+        <span className="journal-topic-sticker">{post.category}</span>
         <span className="journal-arrow">
           <ArrowUpRight size={21} />
         </span>
       </div>
-      <div className="journal-meta">
-        <span>{post.category}</span>
-        <span>{post.minutes} MIN DE LECTURA</span>
-      </div>
+      <div className="journal-card-body">
+      <div className="journal-meta"><span>Ideas para tu negocio</span><span><Clock3 size={12} /> {post.minutes} min</span></div>
       <h3>{post.title}</h3>
       <p>{post.description}</p>
       <span className="journal-read">
-        Leer la idea <ArrowUpRight size={15} />
+        Explorar la guía <ArrowUpRight size={18} />
       </span>
+      </div>
     </Link>
   );
 }
@@ -49,6 +47,7 @@ export function JournalGrid({ posts }: { posts: PostSummary[] }) {
   );
   return (
     <>
+      <div className="journal-library-heading" id="guias"><div><span className="journal-kicker">PARA TU SIGUIENTE PASO</span><h2>Elige tu próxima idea<span>.</span></h2></div><p>Guías cortas. Ejemplos para probar.<br /> Decisiones más claras.</p></div>
       <div className="journal-toolbar">
         <div
           className="filters"
@@ -61,6 +60,7 @@ export function JournalGrid({ posts }: { posts: PostSummary[] }) {
                 key={c}
                 aria-pressed={category === c}
                 className={category === c ? "selected" : ""}
+                data-topic={posts.find(p => p.category === c)?.experience}
                 onClick={() => setCategory(c)}
               >
                 {c}
@@ -89,7 +89,7 @@ export function JournalGrid({ posts }: { posts: PostSummary[] }) {
         {filtered.length}{" "}
         {filtered.length === 1 ? "idea para explorar" : "ideas para explorar"}
       </p>
-      <div className="journal-grid">
+      <div className="journal-grid" data-filtered={category !== "Todas las ideas" || !!query}>
         {filtered.map((post, i) => (
           <JournalCard key={post.slug} post={post} index={i} />
         ))}

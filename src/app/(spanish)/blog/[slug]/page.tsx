@@ -11,6 +11,8 @@ import { articleExperiences } from "@/data/article-experiences";
 import { JournalCard } from "@/components/journal/JournalGrid";
 import { JsonLd, breadcrumbs, pageMetadata } from "@/lib/seo";
 import { assetPath } from "@/lib/paths";
+import { JournalMotion } from "@/components/journal/JournalMotion";
+import "@/components/journal/journal-color.css";
 export function generateStaticParams() {
   return journalPosts.map((p) => ({ slug: p.slug }));
 }
@@ -51,7 +53,8 @@ export default async function Article({
   if (!p) notFound();
   const service = servicePages.find((item) => item.slug === p.relatedService)!;
   return (
-    <main id="main" className="inner-main article-page">
+    <main id="main" className="inner-main article-page journal-color" data-topic={p.experience}>
+      <JournalMotion />
       <div className="container">
         <JsonLd
           data={{
@@ -84,7 +87,7 @@ export default async function Article({
           Volver a las ideas
         </Link>
         <header className="article-header">
-
+          <span className="article-topic-pill">{p.category} · Guía práctica</span>
           <h1>{p.title}</h1>
           <p>{p.takeaway}</p>
           <a className="text-link article-try-link" href="#ejemplo-interactivo">Probar el ejemplo interactivo <ArrowUpRight size={15} aria-hidden="true" /></a>
@@ -165,7 +168,7 @@ export default async function Article({
         </div>
         <section className="section">
           <div className="section-row">
-
+            <h2 className="journal-related-title">Sigue conectando ideas<span>.</span></h2>
             <Link href="/blog" className="text-link">
               Todas las ideas
               <ArrowUpRight size={16} />
