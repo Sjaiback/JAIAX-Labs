@@ -1,5 +1,6 @@
 import { basicPlan, planLabel, plans } from "./pricing";
 import type { ExperienceKind } from "./article-experiences";
+import { moreJournalEntries } from "./journal-more";
 export interface ArticleSection {
   id: string;
   title: string;
@@ -17,6 +18,7 @@ export interface JournalPost {
   minutes: number;
   art: "web" | "automation" | "seo";
   experience: ExperienceKind;
+  exercise?: { title: string; intro: string; variant?: string };
   image: { src: string; thumbnail: string; alt: string; width: number; height: number };
   takeaway: string;
   sections: ArticleSection[];
@@ -370,7 +372,7 @@ const journalEntries: Omit<JournalPost, "minutes">[] = [
     ],
   },
 ];
-export const journalPosts: JournalPost[] = journalEntries.map((p) => ({
+export const journalPosts: JournalPost[] = [...moreJournalEntries, ...journalEntries].map((p) => ({
   ...p,
   minutes: Math.max(
     1,
@@ -392,6 +394,7 @@ export const postSummaries: PostSummary[] = journalPosts.map((p) => ({
   minutes: p.minutes,
   art: p.art,
   experience: p.experience,
+  exercise: p.exercise,
   image: p.image,
   takeaway: p.takeaway,
   relatedService: p.relatedService,

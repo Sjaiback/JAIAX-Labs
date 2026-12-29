@@ -5,7 +5,8 @@ import { ImageResponse } from 'next/og.js';
 
 const moduleUrl = (source) => `data:text/javascript;base64,${Buffer.from(ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2020 } }).outputText).toString('base64')}`;
 const pricingUrl = moduleUrl(await readFile(new URL('../src/data/pricing.ts', import.meta.url), 'utf8'));
-const journalSource = (await readFile(new URL('../src/data/journal.ts', import.meta.url), 'utf8')).replace('"./pricing"', JSON.stringify(pricingUrl));
+const moreJournalUrl = moduleUrl(await readFile(new URL('../src/data/journal-more.ts', import.meta.url), 'utf8'));
+const journalSource = (await readFile(new URL('../src/data/journal.ts', import.meta.url), 'utf8')).replace('"./pricing"', JSON.stringify(pricingUrl)).replace('"./journal-more"', JSON.stringify(moreJournalUrl));
 const { journalPosts } = await import(moduleUrl(journalSource));
 const { copy } = await import(moduleUrl(await readFile(new URL('../src/i18n/copy.ts', import.meta.url), 'utf8')));
 const directory = new URL('../public/social/', import.meta.url);

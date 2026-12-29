@@ -15,6 +15,10 @@
 .journal-color [data-topic="systems"],.journal-color[data-topic="systems"] { --story-accent:#78e3ba; --story-paper:#e0f7ec; --story-ink:#143e36; }
 .journal-color [data-topic="pricing"],.journal-color[data-topic="pricing"] { --story-accent:#bea2ff; --story-paper:#eee5ff; --story-ink:#34244f; }
 .journal-color [data-topic="seo"],.journal-color[data-topic="seo"] { --story-accent:#83d7ff; --story-paper:#e0f3ff; --story-ink:#18394f; }
+.journal-color [data-topic="whatsapp"],.journal-color[data-topic="whatsapp"],.journal-color [data-topic="savings"],.journal-color[data-topic="savings"],.journal-color [data-topic="pipeline"],.journal-color[data-topic="pipeline"] { --story-accent:#78e3ba; --story-paper:#def6eb; --story-ink:#163f36; }
+.journal-color [data-topic="prompts"],.journal-color[data-topic="prompts"],.journal-color [data-topic="checklist"],.journal-color[data-topic="checklist"] { --story-accent:#c2a4ff; --story-paper:#ede5ff; --story-ink:#36264e; }
+.journal-color [data-topic="funnel"],.journal-color[data-topic="funnel"] { --story-accent:#ffad91; --story-paper:#ffeadf; --story-ink:#542c35; }
+.journal-color [data-topic="structure"],.journal-color[data-topic="structure"],.journal-color [data-topic="speed"],.journal-color[data-topic="speed"] { --story-accent:#92b4ff; --story-paper:#e4edff; --story-ink:#233b64; }
 .journal-color.journal-index { padding-top:132px; padding-bottom:72px; }
 .journal-color-hero { display:grid; grid-template-columns:1.02fr 1fr; align-items:center; gap:clamp(32px,5vw,80px); padding:35px 0 75px; }
 .journal-kicker { display:inline-flex; align-items:center; gap:10px; font-family:var(--font-dm-mono),monospace; font-size:10px; letter-spacing:.12em; line-height:1.6; color:#aabbdc; }

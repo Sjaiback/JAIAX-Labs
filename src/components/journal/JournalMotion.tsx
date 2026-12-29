@@ -22,7 +22,7 @@ export function JournalMotion() {
         animation.onfinish = () => animations.delete(animation);
       });
     }, { threshold: 0.08 });
-    root.querySelectorAll(".journal-grid,.article-visual").forEach(node => observer.observe(node));
+    root.querySelectorAll(".journal-grid,.article-visual,.story-key-idea,.article-playground").forEach(node => observer.observe(node));
     const stop = () => { if (media.matches) animations.forEach(animation => animation.cancel()); };
     media.addEventListener("change", stop);
     return () => { observer.disconnect(); animations.forEach(animation => animation.cancel()); media.removeEventListener("change", stop); };

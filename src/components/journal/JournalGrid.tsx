@@ -20,7 +20,7 @@ export function JournalCard({
         </span>
       </div>
       <div className="journal-card-body">
-      <div className="journal-meta"><span>Ideas para tu negocio</span><span><Clock3 size={12} /> {post.minutes} min</span></div>
+      <div className="journal-meta"><span>Guía + ejemplo interactivo</span><span><Clock3 size={12} /> {post.minutes} min</span></div>
       <h3>{post.title}</h3>
       <p>{post.description}</p>
       <span className="journal-read">

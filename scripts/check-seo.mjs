@@ -25,13 +25,9 @@ assert.equal(isIndexableSite("http://example.test", true), false);
 assert.equal(isIndexableSite("https://example.test", false), false);
 assert.equal(isIndexableSite("https://example.test", true), true);
 
-const articleSlugs = [
-  "excel-o-sistema-para-mi-negocio",
-  "como-una-web-ayuda-a-vender",
-  "cuanto-cuesta-pagina-web-peru",
-  "automatizacion-n8n-negocios",
-  "seo-para-web-de-servicios",
-];
+const editorialSources = await Promise.all(["journal.ts", "journal-more.ts"].map(file => readFile(new URL(`../src/data/${file}`, import.meta.url), "utf8")));
+const articleSlugs = editorialSources.flatMap(source => [...source.matchAll(/slug:\s*"([^"]+)"/g)].map(match => match[1]));
+assert.equal(articleSlugs.length, new Set(articleSlugs).size, "Unique editorial URLs");
 const serviceSlugs = [
   "desarrollo-web-peru",
   "tiendas-online-peru",

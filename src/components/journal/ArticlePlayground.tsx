@@ -6,6 +6,8 @@ import Link from "@/components/ui/site-link";
 import { plans } from "@/data/pricing";
 import { articleExperiences, processAdvice, recommendedPlan, workflowStages, type ExperienceKind, type ProcessNeeds, type WebScope, type WorkflowCase } from "@/data/article-experiences";
 import "./article-playground.css";
+import { ExtraPlayground } from "./ExtraPlaygrounds";
+import { FlaskConical, MousePointer2 } from "lucide-react";
 
 function WebsiteExample() {
   const [clear, setClear] = useState(false);
@@ -106,13 +108,13 @@ function SeoExample() {
   </>;
 }
 
-export function ArticlePlayground({ kind }: { kind: ExperienceKind }) {
-  const content = articleExperiences[kind];
+export function ArticlePlayground({ kind, exercise }: { kind: ExperienceKind; exercise?: { title: string; intro: string; variant?: string } }) {
+  const content = exercise || articleExperiences[kind];
   const root = useRef<HTMLElement>(null);
   useEffect(() => { root.current?.setAttribute("data-ready", "true"); }, []);
   return <section ref={root} id="ejemplo-interactivo" className="article-playground" aria-labelledby="playground-title" data-experience={kind}>
-    <span className="play-label">Explora el ejemplo</span><h2 id="playground-title">{content.title}</h2><p className="play-intro">{content.intro}</p>
+    <div className="lab-heading"><span className="lab-icon"><FlaskConical size={23} /></span><span className="play-label">EL LABORATORIO<br /><strong>Aprende probando</strong></span><MousePointer2 className="lab-cursor" size={26} /></div><h2 id="playground-title">{content.title}</h2><p className="play-intro">{content.intro}</p>
     <noscript><p>Activa JavaScript para usar los controles. Puedes seguir leyendo la guía completa a continuación.</p></noscript>
-    {kind === "website" ? <WebsiteExample /> : kind === "systems" ? <ProcessExample /> : kind === "pricing" ? <PricingExample /> : kind === "automation" ? <WorkflowExample /> : <SeoExample />}
+    {kind === "website" ? <WebsiteExample /> : kind === "systems" ? <ProcessExample /> : kind === "pricing" ? <PricingExample /> : kind === "automation" ? <WorkflowExample /> : kind === "seo" ? <SeoExample /> : <ExtraPlayground kind={kind} variant={exercise?.variant} />}
   </section>;
 }

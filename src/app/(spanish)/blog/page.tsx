@@ -40,7 +40,7 @@ export default function Blog() {
           <h1>Ideas para hacer<br /><span>crecer tu negocio.</span></h1>
           <p>Web, automatización y decisiones que mueven tu negocio. Aquí las ideas se leen, se exploran y se ponen a prueba.</p>
           <a className="journal-browse" href="#guias">Encuentra tu próxima idea <ArrowDown size={18} /></a>
-          <div className="journal-hero-topics"><span>Diseño web</span><i /><span>n8n</span><i /><span>Sistemas</span></div>
+          <div className="journal-hero-topics"><span>{postSummaries.length} guías interactivas</span><i /><span>Web · IA · n8n · Ventas</span></div>
         </div>
         <Link href={`/blog/${featured.slug}/`} className="journal-feature" data-topic="automation">
           <div className="journal-feature-image"><Image src={featured.image.src} width={1440} height={960} alt={featured.image.alt} loading="eager" fetchPriority="high" /><span className="journal-feature-label"><Sparkles size={15} /> Empieza por aquí</span></div>
